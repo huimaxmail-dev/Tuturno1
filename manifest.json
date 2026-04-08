@@ -1,0 +1,27 @@
+{
+  "name": "Turnito - Tu red de fútbol",
+  "short_name": "Turnito",
+  "description": "Plataforma para gestionar partidos de fútbol 5, 7 y 12. Reservá turnos, buscá rivales y mucho más.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0A0A",
+  "theme_color": "#FF6B4A",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["sports", "lifestyle"],
+  "lang": "es-AR",
+  "dir": "ltr"
+}
